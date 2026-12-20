@@ -1,7 +1,7 @@
 {
   "name": "@gensuki/identity-sdk",
   "version": "1.0.0",
-  "description": "Lightweight TypeScript SDK for Gensuki Identity resolution, public attestation checks, and Bring-Your-Own-RPC on-chain domain registration across Ethereum, Base, and Polygon.",
+  "description": "Lightweight TypeScript SDK for Gensuki Identity resolution, public attestation checks, and on-chain domain registration across Ethereum, Base, and Polygon.",
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.js",

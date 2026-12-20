@@ -100,7 +100,7 @@ const result = await gensuki.registerDomain({
 
 ## Contract Addresses
 
-| Chain | Chain ID | `XDomainRegistry` | `DomainStorage` | `AddressResolver` | `Blacklist` |
+| Chain | Chain ID | `DomainRegistry` | `DomainStorage` | `AddressResolver` | `Blacklist` |
 |---|---|---|---|---|---|
 | **Base** | `8453` | `0xC80B9C6363af45451ed8ECD7FcB552aF3a521136` | `0x105ea59097695FF14051A2e0853c499907bc47CE` | `0xD8CcB10b69D6a1A9C86f5C95A7dFb84c26A8f71c` | `0x4249Ee77A30E2b117212AdBa01be8c58556357c2` |
 | **Polygon** | `137` | `0x7aB8255aD9cA14A5B00141c792f680d82AAd032A` | `0xb81b78574e53a65DBf4b9cEAcdDef72747466945` | `0x11C01c9D8f76893DE1858ad2D920A5E6f39e570D` | `0x70b8F72108401641EC658c8660ea1cFb03Eb4e6E` |
